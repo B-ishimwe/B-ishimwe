@@ -15,6 +15,5 @@ Full-stack web and Python developer focused on applied AI and Computer Engineeri
 ## Currently Focused On
 - Strengthening  **Python** and **Computer Engineering** 
 - Building full-stack web apps and applied AI 
-Here are some ideas to get you started:
 - 📫 How to reach me: blaiseishimwe000@gmail.com
 -->
