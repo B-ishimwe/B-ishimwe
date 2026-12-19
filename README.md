@@ -1,5 +1,5 @@
 
-# Hi, I'm Blaise Ishimwe 👋
+#  I'm Blaise Ishimwe 
 
 Full-stack web and Python developer focused on applied AI and Computer Engineering foundations, building practical software from **Kigali, Rwanda**.
 
